@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timely — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f6f4ff;
+    --surface: #ffffff;
+    --text: #1b1830;
+    --text-muted: #5e5a7a;
+    --accent: #f46e4d;
+    --border: #ddd8f3;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f0d1f;
+      --surface: #181530;
+      --text: #eae7ff;
+      --text-muted: #b4afd6;
+      --accent: #a99bff;
+      --border: #3a3560;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f0d1f;
+    --surface: #181530;
+    --text: #eae7ff;
+    --text-muted: #b4afd6;
+    --accent: #a99bff;
+    --border: #3a3560;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 72px;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 19px;
+    margin-top: 36px;
+    margin-bottom: 10px;
+    color: var(--accent);
+  }
+  p, li { font-size: 15.5px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 14.5px;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { color: var(--text-muted); font-weight: 600; }
+  .contact {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 14.5px;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy for Timely</h1>
+  <div class="updated">Last updated: <strong>06/12/2026</strong></div>
+
+  <p>Timely is a time-blocking and focus app developed by <strong> me: Aryan Gupta</strong>. This policy explains, in plain language, what information Timely uses and how.</p>
+
+  <div class="card">
+    <strong>In short:</strong> Timely stores everything on your own phone. It has no server, no user accounts, and no internet connection of its own. Nothing you enter into Timely is sent to us, to the developer, or to anyone else.
+  </div>
+
+  <h2>1. What information Timely stores</h2>
+  <p>Everything below is saved only in the app's local storage on your device, using Android's standard on-device database and settings storage. None of it is transmitted anywhere.</p>
+  <ul>
+    <li>The name you give the app, so it can greet you and speak task alerts.</li>
+    <li>The tasks, categories, colours, and repeat schedules you create.</li>
+    <li>Whether and when you completed, paused, or resumed a task, and the time you spent on it.</li>
+    <li>Habits you create and your daily check-ins for them.</li>
+    <li>Your daily mood reflections, if you choose to save them.</li>
+    <li>Zen Mode focus session lengths and your chosen settings (sounds, scenes, duration).</li>
+    <li>In-app preferences, such as alert style, reminder timing, theme, and Focus Galaxy progress (XP, levels, badges).</li>
+  </ul>
+
+  <h2>2. What Timely does not do</h2>
+  <ul>
+    <li>Timely does not require you to create an account or sign in.</li>
+    <li>Timely does not connect to the internet, run analytics, or use advertising.</li>
+    <li>Timely does not collect your location, contacts, photos, microphone, or camera data.</li>
+    <li>Timely does not share, sell, or transmit any of your information to us or to any third party, because the app has no mechanism to send data anywhere.</li>
+  </ul>
+
+  <h2>3. Permissions Timely requests, and why</h2>
+  <table>
+    <tr><th>Permission</th><th>Why Timely needs it</th></tr>
+    <tr><td>Notifications</td><td>To show task alerts, reminders, and the "time's up" notification.</td></tr>
+    <tr><td>Alarms &amp; reminders (exact alarms)</td><td>So a task's spoken alert and reminders fire at the exact time you scheduled, even if the app is closed.</td></tr>
+    <tr><td>Run in foreground (foreground service)</td><td>Lets Timely keep speaking a task announcement, with a visible notification and Stop button, until you dismiss it.</td></tr>
+    <tr><td>Start on device boot</td><td>Re-schedules your task alarms after your phone restarts, since Android clears all alarms on reboot.</td></tr>
+  </table>
+  <p>None of these permissions give Timely, or anyone else, access to information beyond what's needed to run the alarm and notification described above, and none of it leaves your device.</p>
+
+  <h2>4. Children's privacy</h2>
+  <p>Timely is a general productivity app and is not directed at children. I do not knowingly collect any information from children, and since the app stores data only on-device with no transmission of any kind, no data about any user, including a child, is ever received by us.</p>
+
+  <h2>5. Data deletion</h2>
+  <p>Because all data lives only on your device, you are always in full control of it:</p>
+  <ul>
+    <li>Delete any task, habit, reflection, or category at any time from within the app.</li>
+    <li>Clear all app data at once via your phone's Settings → Apps → Timely → Storage → Clear data.</li>
+    <li>Uninstalling Timely permanently removes all of its stored data from your device.</li>
+  </ul>
+
+  <h2>6. Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this same web address with a new "Last updated" date above. Continued use of Timely after a change means you accept the revised policy.</p>
+
+  <h2>7. Contact</h2>
+  <p>If you have questions about this policy or about Timely's handling of information, contact:</p>
+  <div class="contact">
+    <strong>Aryan Gupta</strong><br>
+    Email: <a href="mailto:aryan2002121@gmail.com">aryan2002121@gmail.com</a>
+  </div>
+
+</div>
+</body>
+</html>
